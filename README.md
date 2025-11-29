@@ -1,5 +1,4 @@
-# Agentic AI for Operational Transformation: A Conceptual Framework
-
+# Agentic AI for Operational Transformation
 This repository provides a conceptual framework and sample code demonstrating how **Agentic AI**—systems composed of multiple specialized AI models working collaboratively—can be used to automate complex, multi-step operational workflows and drive transformation.
 
 ## The Operational Challenge
@@ -41,3 +40,14 @@ This approach moves beyond simple chat-based LLMs to create tangible business im
 * **Reducing Operational Cycle Time:** Automating the analysis phase of continuous improvement.
 * **Improving Decision Quality:** Basing recommendations on real-time data analysis without human bias.
 * **Scaling Expertise:** Replicating the expertise of a senior analyst across all operational streams simultaneously.
+
+---
+
+## 🎤 Thought Leadership & Presentations
+
+As a speaker on advanced technology and operational strategy, I have presented this Agentic AI framework to executive audiences at conferences and internal strategy sessions.
+
+* **"From Monolith to Multi-Agent: Architecting the Autonomous Enterprise"** (Gartner/GDS Summit, 2024)
+    * *Focus:* The shift from simple LLM integration to complex, multi-agent orchestration for business process automation.
+* **"The Six Sigma of Software: Using Agentic AI for Continuous Process Improvement"** (Internal Strategy Session, 2025)
+    * *Focus:* Applying DMAIC principles (Define, Measure, Analyze, Improve, Control) to AI-driven process optimization, as demonstrated by the agents in this repository.
